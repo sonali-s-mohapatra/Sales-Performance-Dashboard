@@ -17,4 +17,6 @@ This project analyzes sales and profitability using Power BI.
 - Power BI
 - CSV dataset
 
-- ## 📷 Dashboard Preview
+## 📷 Dashboard Preview
+
+  ![Dashboard](dashboard.png)
