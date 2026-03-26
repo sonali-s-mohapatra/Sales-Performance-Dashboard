@@ -19,4 +19,8 @@ This project analyzes sales and profitability using Power BI.
 
 ## 📷 Dashboard Preview
 
-  ![Dashboard](dashboard.png)
+  #### Sales Overview
+  ![Sales Overview](dashboard.png)
+
+  #### Profitability & Risk Analysis
+  ![Profitability](dashboard2.png)
